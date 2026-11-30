@@ -28,13 +28,13 @@
   <img src="../icona.png" width="56" height="56" alt="" style="border-radius:12px">
   <h1>Meteor – Privacy Policy</h1>
 </header>
-<p class="muted">Ultimo aggiornamento / Last updated: 26 novembre 2026 / November 26, 2026</p>
+<p class="muted">Ultimo aggiornamento / Last updated: 30 novembre 2026 / November 30, 2026</p>
 <nav><a href="#it">Italiano</a><a href="#en">English</a></nav>
 
 <!-- ============================================================ ITALIANO -->
 <section id="it" lang="it">
   <h2>Informativa sulla privacy</h2>
-  <p>Questa informativa descrive come l'app <strong>Meteor</strong> per Android
+  <p>Questa informativa descrive come l'app <strong>Meteor</strong> per Android e iOS
   (<code>com.alangardini.meteor</code>) tratta i dati degli utenti.</p>
 
   <h3>Titolare del trattamento</h3>
@@ -45,16 +45,19 @@
   <p>L'elenco delle località che salvi (nome e coordinate), la località predefinita, le
   impostazioni (tema e unità di misura) e l'ultima previsione scaricata vengono salvati
   <strong>solo sul tuo dispositivo</strong>. Puoi cancellarli in qualsiasi momento eliminando le
-  località dall'app, disinstallandola o cancellandone i dati dalle impostazioni di Android.</p>
+  località dall'app, disinstallandola o (su Android) cancellandone i dati dalle impostazioni del sistema.</p>
   <p>L'app non richiede registrazione e non raccoglie nome, email, contatti o foto.</p>
 
   <h3>Posizione</h3>
   <p>L'app chiede il permesso di <strong>posizione approssimativa</strong> (non quella precisa) solo
   se tocchi "Usa la mia posizione", per aggiungere il luogo in cui ti trovi all'elenco delle località.
   La posizione viene letta in quel momento, non in background, e non viene mai tracciata.
-  Puoi usare l'app anche senza questo permesso, cercando le località per nome.</p>
+  Puoi usare l'app anche senza questo permesso, cercando le località per nome.
+  Su iPhone la richiesta propone la posizione approssimativa; anche se scegli quella precisa, il nostro server
+  la arrotonda alla griglia di circa 10 km descritta qui sotto.</p>
   <p>Per trovare il nome di un luogo (ricerca per nome, o nome della posizione attuale) l'app usa
-  il servizio di geocodifica di Android, fornito dal sistema del tuo telefono (di solito Google).</p>
+  il servizio di geocodifica fornito dal sistema del tuo telefono: di solito Google su Android,
+  Apple su iPhone.</p>
 
   <h3>Richieste delle previsioni</h3>
   <p>Per mostrarti il meteo, l'app invia al nostro server (Oracle Cloud, Unione Europea) le
@@ -62,7 +65,11 @@
   coordinate a una griglia di circa 10 km e salva soltanto la previsione di quella zona, che
   serve a tutti gli utenti della stessa zona: le richieste non sono collegate a te, a un account
   o al tuo dispositivo. Come ogni servizio web, il server riceve anche l'indirizzo IP necessario a
-  risponderti, che non viene usato per identificarti.</p>
+  risponderti, che non viene usato per identificarti né salvato.</p>
+  <p>Per controllare che il servizio funzioni, il server tiene per 90 giorni un registro tecnico di
+  ogni richiesta: ora, zona (la griglia di circa 10 km), lingua, esito, durata, versione dell'app,
+  versione del sistema (Android o iOS) e modello del telefono. Il registro non contiene l'indirizzo IP né
+  identificativi del dispositivo, quindi non permette di risalire a te.</p>
   <p>I dati meteo provengono da più fornitori (MET Norway, Met Office, OpenWeather, Pirate Weather, Visual Crossing, WeatherAPI.com) e vengono scaricati dal nostro server:
   la tua posizione non viene inviata a questi fornitori a tuo nome. Il testo di sintesi della
   previsione è generato da un servizio di intelligenza artificiale (Anthropic) a partire dai
@@ -73,7 +80,7 @@
   fornito da <strong>Google AdMob</strong> (Google Ireland Limited). Per mostrare e misurare gli
   annunci, e per prevenire le frodi, l'SDK di AdMob può raccogliere e trattare:</p>
   <ul>
-    <li>l'ID pubblicità del dispositivo (Android Advertising ID);</li>
+    <li>l'ID pubblicità del dispositivo (su Android l'Advertising ID; su iPhone l'IDFA, solo se lo consenti nella richiesta di Apple, vedi sotto);</li>
     <li>l'indirizzo IP e la posizione approssimativa che se ne ricava;</li>
     <li>informazioni sul dispositivo (modello, sistema operativo, lingua);</li>
     <li>dati di interazione con gli annunci (visualizzazioni e clic) e dati diagnostici.</li>
@@ -84,6 +91,11 @@
   <strong>modificare la scelta in ogni momento</strong> da <em>Impostazioni → Opzioni privacy</em>
   all'interno dell'app. Puoi anche reimpostare o eliminare l'ID pubblicità dalle impostazioni di
   Android.</p>
+  <p>Su iPhone, dopo il consenso, l'app mostra anche la richiesta di Apple
+  <em>"Consentire a Meteor di tracciare le tue attività?"</em> (App Tracking Transparency).
+  Se scegli <em>Non tracciarmi</em>, l'app non accede all'identificativo pubblicitario (IDFA) e gli
+  annunci restano non personalizzati. Puoi cambiare idea da <em>Impostazioni di iOS → Privacy e
+  sicurezza → Tracciamento</em>.</p>
   <p>Per sapere come Google utilizza i dati:
   <a href="https://policies.google.com/technologies/partner-sites">Come Google utilizza i dati
   dei siti e delle app partner</a> e
@@ -117,7 +129,7 @@
 <!-- ============================================================ ENGLISH -->
 <section id="en" lang="en">
   <h2>Privacy Policy</h2>
-  <p>This policy describes how the <strong>Meteor</strong> app for Android
+  <p>This policy describes how the <strong>Meteor</strong> app for Android and iOS
   (<code>com.alangardini.meteor</code>) handles user data.</p>
 
   <h3>Data controller</h3>
@@ -127,25 +139,30 @@
   <h3>Data stored on your device</h3>
   <p>The places you save (name and coordinates), your default place, your settings (theme and
   units) and the last downloaded forecast are stored <strong>only on your device</strong>. You can
-  delete them at any time by removing places in the app, uninstalling it or clearing its data in
-  Android settings.</p>
+  delete them at any time by removing places in the app, uninstalling it or (on Android) clearing its data in
+  the system settings.</p>
   <p>The app requires no sign-up and does not collect your name, email, contacts or photos.</p>
 
   <h3>Location</h3>
   <p>The app asks for <strong>approximate location</strong> permission (never precise location)
   only when you tap "Use my location", to add the place where you are to your list. Your location is
   read at that moment, never in the background, and is never tracked. You can use the app without
-  this permission by searching places by name.</p>
+  this permission by searching places by name. On iPhone the request suggests approximate location;
+  even if you choose precise location, our server rounds it to the grid of about 10 km described below.</p>
   <p>To find a place's name (search by name, or the name of your current position) the app uses
-  Android's geocoding service, provided by your phone's system (usually Google).</p>
+  the geocoding service provided by your phone's system: usually Google on Android, Apple on iPhone.</p>
 
   <h3>Forecast requests</h3>
   <p>To show the weather, the app sends our server (Oracle Cloud, European Union) the
   <strong>coordinates of the chosen place</strong> and the app language. The server rounds the
   coordinates to a grid of about 10 km and stores only the forecast for that area, which is shared
   by all users in the same area: requests are not linked to you, to an account or to your device.
-  Like any web service, the server also receives the IP address needed to reply, which is not used
-  to identify you.</p>
+  Like any web service, the server also receives the IP address needed to reply, which is neither
+  used to identify you nor stored.</p>
+  <p>To check that the service works, the server keeps a technical log of each request for 90 days:
+  time, area (the grid of about 10 km), language, result, duration, app version, system version
+  (Android or iOS) and phone model. The log contains no IP address or device identifiers, so it cannot be traced
+  back to you.</p>
   <p>Weather data comes from several providers (MET Norway, Met Office, OpenWeather, Pirate Weather, Visual Crossing, WeatherAPI.com) and is downloaded by our server: your
   location is not sent to these providers on your behalf. The forecast summary text is generated
   by an artificial intelligence service (Anthropic) from the forecast figures only, with no
@@ -156,7 +173,7 @@
   served by <strong>Google AdMob</strong> (Google Ireland Limited). To show and measure ads and to
   prevent fraud, the AdMob SDK may collect and process:</p>
   <ul>
-    <li>the device advertising ID (Android Advertising ID);</li>
+    <li>the device advertising ID (the Advertising ID on Android; the IDFA on iPhone, only if you allow it in Apple's prompt, see below);</li>
     <li>IP address and the approximate location derived from it;</li>
     <li>device information (model, operating system, language);</li>
     <li>ad interaction data (impressions and clicks) and diagnostic data.</li>
@@ -166,6 +183,11 @@
   personalized and non-personalized ads, and <strong>change your choice at any time</strong> from
   <em>Settings → Privacy options</em> in the app. You can also reset or delete your advertising ID
   in Android settings.</p>
+  <p>On iPhone, after consent, the app also shows Apple's prompt
+  <em>"Allow Meteor to track your activity?"</em> (App Tracking Transparency). If you choose
+  <em>Ask App Not to Track</em>, the app does not access the advertising identifier (IDFA) and ads
+  stay non-personalized. You can change this in <em>iOS Settings → Privacy &amp; Security →
+  Tracking</em>.</p>
   <p>To learn how Google uses data:
   <a href="https://policies.google.com/technologies/partner-sites">How Google uses information
   from sites or apps that use its services</a> and
